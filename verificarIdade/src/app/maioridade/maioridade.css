@@ -1,0 +1,96 @@
+/* Fundo */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+/* Centralização */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Título */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input group */
+.input-group {
+  text-align: left;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #43cea2;
+  box-shadow: 0 0 5px rgba(67, 206, 162, 0.5);
+}
+
+/* Botão */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #43cea2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2bbf91;
+}
+
+/* Resultado */
+.resultado {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f4f4f4;
+}
+
+.valor {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.situacao strong {
+  color: #185a9d;
+}

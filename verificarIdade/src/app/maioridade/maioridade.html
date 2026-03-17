@@ -1,0 +1,21 @@
+<div class="container">
+  <div class="card">
+    <h1>Verificador de Idade</h1>
+
+    <div class="form">
+      <div class="input-group">
+        <label>Informe sua idade</label>
+        <input type="number" [(ngModel)]="idade" placeholder="Ex: 18">
+      </div>
+
+      <button (click)="verificarIdade()">Verificar</button>
+    </div>
+
+    <div class="resultado" *ngIf="idade > 0">
+      <p class="valor">Sua idade: {{ idade }}</p>
+      <p class="situacao">
+        Conclusão: <strong>{{ resultado }}</strong>
+      </p>
+    </div>
+  </div>
+</div>
